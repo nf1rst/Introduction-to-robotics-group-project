@@ -84,3 +84,11 @@ The application has two work modes: automatic and manual
 | distance | Returns distance in meters | a,b |
 | move_to | Moves robot to a pose, check is optional  | robot, pose, check=None|
 | go_to_home | Return robot to home position | robot|
+
+## 4. Cycle 
+
+| Function name  | Description | Params |
+|-------|-----|-----|
+| step | Logs the steps for terminal output | text, log=None |
+| move_workpiece | Moves the workpiece from buffer1 to buffer2 (internal) | robot, number, src, dest |
+| run_cycle | Checks the vacuum state,  moves the workpiece and returns home  | robot, log|
