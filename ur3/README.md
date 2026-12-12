@@ -92,3 +92,12 @@ The application has two work modes: automatic and manual
 | step | Logs the steps for terminal output | text, log=None |
 | move_workpiece | Moves the workpiece from buffer1 to buffer2 (internal) | robot, number, src, dest |
 | run_cycle | Checks the vacuum state,  moves the workpiece and returns home  | robot, log|
+
+
+## 5. Manual.py
+
+| Function name  | Description | Params |
+|-------|-----|-----|
+| move_step | Move TCP by mm along X, Y or Z of the base or user system|  robot, axis, mm, frame="Base"|
+| rotate_step | Rotates the TCP around a Base axis through the TCP   | robot, axis, degrees, own_math=True |
+| user_step_to_base | ? | axis, point| 
