@@ -38,7 +38,7 @@ The application has two work modes: automatic and manual
 | matrix_to_rotvec | From rot matrix to rot vector (3x3 matrix -> angle*axis) | rotMtrix |
 | rotate_about_base_axis | Turns the TCP around the base axis(X, Y or Z) | pose, axis_name, angle_rad| 
 
-## 3. Robot.py
+## 2. Robot.py
 
 #### 1.1 Simulation control
 
@@ -51,7 +51,7 @@ The application has two work modes: automatic and manual
 | stop_sim | Stops the simulation  | x|
 | play | Starts the simulation  | x|
 
-#### 1.2 TCP pose 
+#### 2.2 TCP pose 
 
 | Function name  | Description | Params |
 |-------|-----| -----| 
@@ -61,7 +61,7 @@ The application has two work modes: automatic and manual
 | get_target | Get the IK target pose (for manual steps)  | x|
 | rotate_with_scene | Rotates the pose around a base axis through the TCP using scene  | pose, axis,angle|
 
-#### 1.3  Joints 
+#### 2.3  Joints 
 
 
 | Function name  | Description | Params |
@@ -75,3 +75,12 @@ The application has two work modes: automatic and manual
 | vacuum_ok | If true, gripper is holding a workpiece | x  |
 | tool_contact | If true, somethig is touching| x  | 
 | ik_status | Returns: ok, out of react, ik off or " " | x  | 
+
+## 3. Motion
+
+| Function name  | Description | Params |
+|-------|-----|-----|
+| wait_sim_seconds | Wait using simulation time  | robot, seconds |
+| distance | Returns distance in meters | a,b |
+| move_to | Moves robot to a pose, check is optional  | robot, pose, check=None|
+| go_to_home | Return robot to home position | robot|
