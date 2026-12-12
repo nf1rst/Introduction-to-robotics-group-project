@@ -37,3 +37,41 @@ The application has two work modes: automatic and manual
 | rotvec_to_matrix | From rot vector to rot matrix (axis*angle -> 3x3 matrix) | rotVector |
 | matrix_to_rotvec | From rot matrix to rot vector (3x3 matrix -> angle*axis) | rotMtrix |
 | rotate_about_base_axis | Turns the TCP around the base axis(X, Y or Z) | pose, axis_name, angle_rad| 
+
+## 3. Robot.py
+
+#### 1.1 Simulation control
+
+| Function name  | Description | Params|
+|-------|-----|-----|
+| sim_state | Returns the current state of the simulation (0=stopped, 8=pause, 17=running)| x|
+| sim_time | Returns the internal simulation time  | x|
+| play | Starts the simulation  | x|
+| pause | Pauses the simulation  | x|
+| stop_sim | Stops the simulation  | x|
+| play | Starts the simulation  | x|
+
+#### 1.2 TCP pose 
+
+| Function name  | Description | Params |
+|-------|-----| -----| 
+| _call | Calls existing script functions (internal)| name, *args|
+| set_target | Sets a new target to reach   | pose|
+| get_tcp | Gets the TCP pose  | x|
+| get_target | Get the IK target pose (for manual steps)  | x|
+| rotate_with_scene | Rotates the pose around a base axis through the TCP using scene  | pose, axis,angle|
+
+#### 1.3  Joints 
+
+
+| Function name  | Description | Params |
+|-------|-----|-----|
+| get_joints_ur | Gets six joint angles | x|
+| set_signal | Sets signals (internal)   | name, value|
+| get_signal | Gets Gets the signal (internal) | name| 
+| get_text | Get text (internal) | name |
+| vacuum | Gripper air in (pick up) | on  | 
+| exhaust | Gripper air out (let go) | on  | 
+| vacuum_ok | If true, gripper is holding a workpiece | x  |
+| tool_contact | If true, somethig is touching| x  | 
+| ik_status | Returns: ok, out of react, ik off or " " | x  | 
