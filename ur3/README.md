@@ -18,6 +18,34 @@ The application has two work modes: automatic and manual
 
 5. Run `python main.py`
 
+If CoppeliaSim and the needed file is not prepared before runing the main.py script, the process will have to be manually killed wiht `taskkill /IM python.exe /F`
+
+### Using the application 
+
+#### Simulation control 
+
+Once started, a window containing the controls will open 
+
+To start working and moving the robot, press Play under Simulation - this start the simulation in Coppelia. Without this the console will print the instructions to start the simulation first 
+
+The simulation can be paused and resumed by pressing Pause and resumed by clicking Play again
+
+The simulation can be stopped by pressing Stop - the robot then returns to the home position
+
+#### Robot control - automatic 
+
+To instruct the robot to execute pick and place with the work pieces specifies in the config.py, make sure the simulation is running and then press Start under Automatic Mode
+
+The robot will mode the 3 selected work pieces to their place in the other buffer and then stop 
+
+#### Robot control - manual 
+
+To manually move the robot, the user can choose the magnitude of movement and rotation (1, 5, 10) and the coordinate system in which the changes will be applied
+
+The vacuum and the exhaust can be manually turn on and off to grab things (state of the equipment can be seen in the top part of the screen)
+
+Clicking the HOME button under Manual Mode will move the robot back into HOME position
+
 ## UR3 documentation
 
 For GUI Tkinter was used for simplicity
