@@ -20,6 +20,8 @@ The application has two work modes: automatic and manual
 
 ## UR3 documentation
 
+For GUI Tkinter was used for simplicity
+
 ## 1. Maths.py 
 
 #### Coordinate systems - input in meters, output in milimeters
